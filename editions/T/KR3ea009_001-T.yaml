@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3ea009/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 黃帝經世素問合編
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ea009.xml
+hash: sha256:e870833e601d91dfec4c38eb6794b6dd0a290e8607d1f44f8d2d99190bf11d75
