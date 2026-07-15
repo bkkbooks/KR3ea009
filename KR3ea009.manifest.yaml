@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ea009/v1
 canonical_location: https://kanripo.org/bkk/KR3ea009/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 黃帝經世素問合編
   identifiers:
@@ -21,4 +21,4 @@ assets:
     filename: KR3ea009_001.yaml
     hash: sha256:e870833e601d91dfec4c38eb6794b6dd0a290e8607d1f44f8d2d99190bf11d75
 table_of_contents: []
-hash: sha256:e6fc6d0ca9a314bd3cb5e572658ab2adba50f277af2aad6aeba0a2b77b5157cc
+hash: sha256:c6924053aae55ca814b2116bc39385af425447e64a35a312f2a050a238238c9a
